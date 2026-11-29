@@ -249,5 +249,7 @@ Staff: lot status and appointment updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
